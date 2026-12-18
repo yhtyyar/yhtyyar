@@ -13,7 +13,7 @@ around them: UI and API test frameworks, CI pipelines, stream-health tools and A
 
 | Project | What it shows | Stack |
 |---|---|---|
-| [**VLC for Android — UI autotests**](https://github.com/yhtyyar/vlc-android/tree/test/kaspresso-framework/application/app/src/androidTest/java/org/videolan/vlc/kaspresso) | My UI test suite for the open-source VLC player: screen objects, custom matchers, test cases TC-xxx, CI workflow | Kotlin · Kaspresso · Espresso |
+| [**VLC for Android — UI autotests**](https://github.com/yhtyyar/vlc-android-autotests) | My UI test suite for the open-source VLC player: screen objects, custom matchers, test cases TC-001…TC-009, CI against a pinned upstream | Kotlin · Kaspresso · Espresso |
 | [**SysMetrics**](https://github.com/yhtyyar/SysMetrics) | Android TV system monitor (CPU, RAM, temperature overlay); 160+ unit and 30+ instrumented tests | Kotlin · MVVM · Hilt · JNI · MockK |
 | [**demoqa-playwright**](https://github.com/yhtyyar/demoqa-playwright) · [report](https://yhtyyar.github.io/demoqa-playwright/) | UI automation framework: POM, cross-browser matrix, Docker, Allure on GitHub Pages | Python · Playwright · pytest · Allure |
 | [**russia-tv-autotests**](https://github.com/yhtyyar/russia-tv-autotests) · [report](https://yhtyyar.github.io/russia-tv-autotests/) | 110 async UI tests for a live streaming website | Python · Playwright (async) · pytest · Allure |
