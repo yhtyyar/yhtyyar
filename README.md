@@ -1,60 +1,33 @@
 # Yhtyyar Kadyrov
 
-**Fullstack QA Engineer | QA Automation Specialist**
+**QA Automation Engineer / SDET** · Android TV · IPTV/OTT · Web
 
----
+I test video streaming products across web, Android, Android TV, Smart TV and desktop, and build the automation
+around them: UI and API test frameworks, CI pipelines, stream-health tools and AI agents that help a QA team work faster.
 
-## Professional Profile
+- 🎯 **Now:** QA Engineer at an IPTV/OTT company (1.5+ years) — full-stack testing of web, mobile, TV and desktop clients
+- 🤖 **Focus:** test automation that runs in CI, not on my laptop; AI agents (Claude Code) for test design, triage and reporting
+- 🧪 **Background:** PhD candidate in organic chemistry — hence ML for drug discovery in my side projects
 
-QA Engineer with extensive expertise in functional testing, API automation, and test design optimization. Specialized in multi-platform testing environments and quality assurance process improvement. Proven ability to identify critical issues and implement intelligent automation solutions to enhance testing efficiency.
+## Featured projects
 
----
+| Project | What it shows | Stack |
+|---|---|---|
+| [**VLC Android — Kaspresso UI tests**](https://github.com/yhtyyar/vlc-android/tree/test/kaspresso-framework/application/app/src/androidTest/java/org/videolan/vlc/kaspresso) | UI test framework for a large real-world Android app: Screen objects, custom matchers, test cases TC-xxx, CI workflow | Kotlin · Kaspresso · Espresso |
+| [**SysMetrics**](https://github.com/yhtyyar/SysMetrics) | Android TV system monitor (CPU, RAM, temperature overlay); 160+ unit and 30+ instrumented tests | Kotlin · MVVM · Hilt · JNI · MockK |
+| [**demoqa-playwright**](https://github.com/yhtyyar/demoqa-playwright) · [report](https://yhtyyar.github.io/demoqa-playwright/) | UI automation framework: POM, cross-browser matrix, Docker, Allure on GitHub Pages | Python · Playwright · pytest · Allure |
+| [**russia-tv-autotests**](https://github.com/yhtyyar/russia-tv-autotests) · [report](https://yhtyyar.github.io/russia-tv-autotests/) | 110 async UI tests for a live streaming website | Python · Playwright (async) · pytest · Allure |
+| [**pole_chudes**](https://github.com/yhtyyar/pole_chudes) · [play](https://yhtyyar.github.io/pole_chudes/) | Browser word game covered by 130+ Playwright e2e tests | TypeScript · React · Playwright |
+| [**tb_drug_discovery**](https://github.com/yhtyyar/tb_drug_discovery) | ML pipeline for anti-TB drug discovery: QSAR → GNN → generative models | Python · RDKit · PyTorch · scikit-learn |
 
-## Technical Competencies
+## Toolbox
 
-**API Testing & Automation**  
-Postman | REST API Testing | HTTP Validation | Test Automation | Python Scripting
-
-**Test Management & Analysis**  
-TestRail | Jira | Charles Proxy (Network Traffic Analysis) | Confluence
-
-**Testing Methodologies**  
-Functional Testing | Cross-Platform Testing | Cross-Browser Testing | Regression Testing | Exploratory Testing | Performance Testing | Security Testing (OWASP) | Test Design & Strategy
-
-**Development & Tools**  
-SQL (PostgreSQL) | Git | Python | Java | Agile Methodology
-
-**Languages**  
-Russian (Native) | English (B1 - Intermediate)
-
----
-
-## Core Capabilities
-
-**Test Strategy & Planning** — Develop comprehensive testing approaches for complex applications across multiple platforms
-
-**API Test Automation** — Design and implement robust test suites using Postman with comprehensive validation protocols
-
-**Multi-Platform Testing** — Execute testing across web, mobile (Android/iOS), and Smart TV environments
-
-**Test Optimization** — Apply advanced test design techniques including boundary value analysis and equivalence partitioning
-
-**Defect Analysis & Documentation** — Identify, analyze, and document issues with clear impact assessment
-
-**Network & Performance Analysis** — Diagnose performance bottlenecks, caching issues, and security vulnerabilities
-
-**Testing Infrastructure** — Develop test documentation, test cases, and automation frameworks
-
-**Process Improvement** — Implement quality assurance best practices and optimize team workflows
-
----
+- **Automation:** Playwright (Python/TS), pytest, Kaspresso/Espresso, JUnit, MockK, Postman, REST API testing
+- **CI & infra:** GitHub Actions, GitLab CI, Jenkins, Docker, Allure
+- **Analysis:** Charles Proxy, ADB/logcat, SQL (PostgreSQL, ClickHouse), HLS/m3u8 stream diagnostics
+- **Process:** test design (BVA, equivalence partitioning), regression strategy, Jira, TestRail, Confluence
+- **Languages:** Python, Kotlin, TypeScript, Java · Russian (native), English (B1)
 
 ## Contact
 
-Email: [yhtiyar2017@yandex.ru](mailto:yhtiyar2017@yandex.ru)  
-Telegram: [@kadyrovqa](https://t.me/kadyrovqa)  
-GitHub: [@yhtyyar](https://github.com/yhtyyar)
-
----
-
-Available for remote positions and challenging QA opportunities
+[Telegram @kadyrovqa](https://t.me/kadyrovqa) · [yhtiyar2017@yandex.ru](mailto:yhtiyar2017@yandex.ru) · open to remote QA Automation / SDET roles
