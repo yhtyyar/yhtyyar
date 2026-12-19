@@ -16,9 +16,9 @@ around them: UI and API test frameworks, CI pipelines, stream-health tools and A
 | [**VLC for Android — UI autotests**](https://github.com/yhtyyar/vlc-android-autotests) | My UI test suite for the open-source VLC player: screen objects, custom matchers, test cases TC-001…TC-009, CI against a pinned upstream | Kotlin · Kaspresso · Espresso |
 | [**SysMetrics**](https://github.com/yhtyyar/SysMetrics) | Android TV system monitor (CPU, RAM, temperature overlay); 160+ unit and 30+ instrumented tests | Kotlin · MVVM · Hilt · JNI · MockK |
 | [**demoqa-playwright**](https://github.com/yhtyyar/demoqa-playwright) · [report](https://yhtyyar.github.io/demoqa-playwright/) | UI automation framework: POM, cross-browser matrix, Docker, Allure on GitHub Pages | Python · Playwright · pytest · Allure |
-| [**russia-tv-autotests**](https://github.com/yhtyyar/russia-tv-autotests) · [report](https://yhtyyar.github.io/russia-tv-autotests/) | 110 async UI tests for a live streaming website | Python · Playwright (async) · pytest · Allure |
-| [**pole_chudes**](https://github.com/yhtyyar/pole_chudes) · [play](https://yhtyyar.github.io/pole_chudes/) | Browser word game covered by 130+ Playwright e2e tests | TypeScript · React · Playwright |
-| [**tb_drug_discovery**](https://github.com/yhtyyar/tb_drug_discovery) | ML pipeline for anti-TB drug discovery: QSAR → GNN → generative models | Python · RDKit · PyTorch · scikit-learn |
+| [**russia-tv-autotests**](https://github.com/yhtyyar/russia-tv-autotests) · [report](https://yhtyyar.github.io/russia-tv-autotests/allure/) | 110 async tests (smoke, HTTP integration, browser e2e) for a live streaming website; Allure history on GitHub Pages | Python · Playwright (async) · pytest · Allure |
+| [**pole_chudes**](https://github.com/yhtyyar/pole_chudes) · [play](https://yhtyyar.github.io/pole_chudes/) | Browser word game with a 137-test Playwright e2e suite (POM, fixtures) running in CI on desktop and mobile | TypeScript · React · Playwright |
+| [**tb_drug_discovery**](https://github.com/yhtyyar/tb_drug_discovery) | ML pipeline for anti-TB drug discovery: QSAR baseline (ROC-AUC 0.94 hold-out) → GNN → generative models; 456 tests in CI | Python · RDKit · PyTorch · scikit-learn |
 
 ## Toolbox
 
