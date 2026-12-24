@@ -31,4 +31,4 @@ around them: UI and API test frameworks, CI pipelines, stream-health tools and A
 
 ## Contact
 
-[Telegram @kadyrovqa](https://t.me/kadyrovqa) · [yhtiyar2017@yandex.ru](mailto:yhtiyar2017@yandex.ru) · open to remote QA Automation / SDET roles
+[Telegram @yhtyyar_kadyrov](https://t.me/yhtyyar_kadyrov) · [yhtiyar2017@yandex.ru](mailto:yhtiyar2017@yandex.ru) · open to remote QA Automation / SDET roles
