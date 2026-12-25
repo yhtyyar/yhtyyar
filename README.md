@@ -10,7 +10,6 @@ with evidence. I write UI autotests in Kotlin with Kaspresso.
   years in QA overall
 - **Strongest in:** player and streams (HLS, DRM, ExoPlayer), ads (VAST, VPAID, SCTE-35 mid-rolls), analytics
   events, subscriptions and payments
-- **Background:** PhD student in organic chemistry, which explains the ML side project below
 
 ## Main projects
 
