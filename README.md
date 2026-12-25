@@ -1,34 +1,56 @@
 # Yhtyyar Kadyrov
 
-**QA Automation Engineer / SDET** · Android TV · IPTV/OTT · Web
+**QA Engineer · Android, Android TV · video streaming (IPTV/OTT)**
 
-I test video streaming products across web, Android, Android TV, Smart TV and desktop, and build the automation
-around them: UI and API test frameworks, CI pipelines, stream-health tools and AI agents that help a QA team work faster.
+I test streaming apps on Android phones and Android TV, and also on iOS, Smart TV and web: live TV, catch-up,
+VOD, subscriptions and ads. I look for the cause of a defect in traffic, logs and data, so a developer gets a bug
+with evidence. I write UI autotests in Kotlin with Kaspresso.
 
-- 🎯 **Now:** QA Engineer at an IPTV/OTT company (1.5+ years) — full-stack testing of web, mobile, TV and desktop clients
-- 🤖 **Focus:** test automation that runs in CI, not on my laptop; AI agents (Claude Code) for test design, triage and reporting
-- 🧪 **Background:** PhD candidate in organic chemistry — hence ML for drug discovery in my side projects
+- **Now:** QA Engineer at [LimeX](https://limexltd.com/) (Lime HD online TV apps) since May 2025; more than two
+  years in QA overall
+- **Strongest in:** player and streams (HLS, DRM, ExoPlayer), ads (VAST, VPAID, SCTE-35 mid-rolls), analytics
+  events, subscriptions and payments
+- **Background:** PhD student in organic chemistry, which explains the ML side project below
 
-## Featured projects
+## Main projects
+
+### [VLC for Android: UI autotests](https://github.com/yhtyyar/vlc-android-autotests) · Kotlin, Kaspresso
+
+Autotests for the open-source VLC player, written as manual-tester scenarios with numbered steps.
+
+- Two suites: phone, and Android TV driven by the remote, both on an emulator in GitHub Actions
+- Every player control is checked twice: what the screen shows and what the playback service did
+- No sleeps and no retries: a test that hangs is a failed test
+- A mutation run breaks the player controls on purpose and shows which tests notice
+
+### [Autotests for a live TV website](https://github.com/yhtyyar/russia-tv-autotests) · Python, Playwright, pytest · [report](https://yhtyyar.github.io/russia-tv-autotests/allure/)
+
+- Unit, component, HTTP integration and browser end-to-end layers
+- When the site answers a CI runner with an anti-bot page, the test is skipped with a reason. It does not pass on a
+  captcha page, and it still fails on a real redirect loop
+
+## Other projects
 
 | Project | What it shows | Stack |
 |---|---|---|
-| [**VLC for Android — UI autotests**](https://github.com/yhtyyar/vlc-android-autotests) | UI test suite for the open-source VLC player, running on an Android emulator in GitHub Actions: screen objects, custom matchers, TC-001…TC-009, logcat/screenshots/video as artifacts, real app issues documented in FINDINGS | Kotlin · Kaspresso · Espresso · Android emulator CI |
-| [**demoqa-playwright**](https://github.com/yhtyyar/demoqa-playwright) · [report](https://yhtyyar.github.io/demoqa-playwright/) | UI + API automation framework, 164 tests: role-based POM, API layer with pydantic contracts, hybrid API→UI tests, network mocking (`page.route`), drag and drop, known site defects as strict xfail; axe-core accessibility checks against a reviewed baseline; CI reruns only infrastructure errors and lists every rerun; Chromium/Firefox/WebKit, Docker, Allure on GitHub Pages | Python · Playwright · pytest · pydantic · axe-core · mypy strict · Allure |
-| [**k6-performance-testing**](https://github.com/yhtyyar/k6-performance-testing) · [report](https://github.com/yhtyyar/k6-performance-testing/blob/main/docs/REPORT.md) | Load, stress, spike, soak and breakpoint tests for a Dockerised API: open workload model, per-endpoint SLO thresholds, Markdown/JUnit reports, latency charts from CSV. A deliberately planted N+1 query that a 20-minute run exposes and a 5-minute one does not (p95 16 ms at 5 min, 2787 ms at 20 min); before / index-only / after runs separate the effect of each fix: p95 2787 → 3.0 ms, flat. Every number in the report comes from a CI artifact | k6 · TypeScript · FastAPI · Docker · GitHub Actions |
-| [**russia-tv-autotests**](https://github.com/yhtyyar/russia-tv-autotests) · [report](https://yhtyyar.github.io/russia-tv-autotests/allure/) | Async test suite for a live streaming website: contract (robots/sitemap), component and HTTP integration run in CI; the browser e2e layer does not, because the site serves GitHub runners a JS anti-bot challenge. The guard skips those tests with a reason instead of failing or passing on a captcha page, and still fails on a real redirect loop — the published Allure report shows the skips | Python · Playwright (async) · pytest · Allure |
-| [**pole_chudes**](https://github.com/yhtyyar/pole_chudes) · [play](https://yhtyyar.github.io/pole_chudes/) | Browser word game with a 136-test Playwright e2e suite on desktop and mobile (POM, fixtures, role locators, no fixed sleeps) against the production build, 395 unit tests; 4 real app bugs found and covered by regression tests; deploy gated on green E2E | TypeScript · React · Playwright |
-| [**tb_drug_discovery**](https://github.com/yhtyyar/tb_drug_discovery) | ML pipeline for anti-TB drug discovery: QSAR baseline (ROC-AUC 0.94 hold-out) → GNN → generative models; 468 tests, strict CI (mypy, bandit, property-based tests); a per-module status table says what is validated and what is exploratory, and code that could not work was deleted rather than shipped behind a warning | Python · RDKit · PyTorch · scikit-learn |
+| [demoqa-playwright](https://github.com/yhtyyar/demoqa-playwright) · [report](https://yhtyyar.github.io/demoqa-playwright/) | UI and API test framework: Page Object Model, response contracts, accessibility baseline, three browsers in CI | Python, Playwright, pytest, pydantic, axe-core, Allure |
+| [k6-performance-testing](https://github.com/yhtyyar/k6-performance-testing) · [report](https://github.com/yhtyyar/k6-performance-testing/blob/main/docs/REPORT.md) | Load, stress, spike and soak tests with a threshold per endpoint. A 20-minute run exposes a slow query that a 5-minute run hides; after the fix p95 drops from 2787 to 3.0 ms | k6, TypeScript, Docker |
+| [pole_chudes](https://github.com/yhtyyar/pole_chudes) · [play](https://yhtyyar.github.io/pole_chudes/) | Browser word game with end-to-end tests on desktop and mobile; deploy waits for green tests | TypeScript, React, Playwright |
+| [tb_drug_discovery](https://github.com/yhtyyar/tb_drug_discovery) | ML pipeline for anti-tuberculosis drug discovery, from my chemistry background | Python, RDKit, PyTorch |
 
-## Toolbox
+## Tools
 
-- **Automation:** Playwright (Python/TS), pytest, Kaspresso/Espresso, JUnit, MockK, Postman, REST API testing
-- **Performance:** k6 (TypeScript), workload modelling, SLO thresholds, latency analysis
-- **CI & infra:** GitHub Actions, GitLab CI, Jenkins, Docker, Allure
-- **Analysis:** Charles Proxy, ADB/logcat, SQL (PostgreSQL, ClickHouse), HLS/m3u8 stream diagnostics
-- **Process:** test design (BVA, equivalence partitioning), regression strategy, Jira, TestRail, Confluence
-- **Languages:** Python, Kotlin, TypeScript, Java · Russian (native), English (B1)
+- **Mobile and TV:** Android Studio, ADB, logcat, Crashlytics, TestFlight
+- **Traffic and API:** Charles Proxy, mitmproxy, Postman, Swagger
+- **Automation:** Kotlin + Kaspresso + UiAutomator, Python + Playwright + pytest, k6, Allure
+- **CI:** GitHub Actions, GitLab CI, Jenkins
+- **Languages:** Russian (native), English (B1)
+
+## How I use AI
+
+The code in these repositories is written with an AI assistant (Claude Code). The test design, the review, the
+debugging on a device and the conclusions are mine.
 
 ## Contact
 
-[Telegram @yhtyyar_kadyrov](https://t.me/yhtyyar_kadyrov) · [yhtiyar2017@yandex.ru](mailto:yhtiyar2017@yandex.ru) · open to remote QA Automation / SDET roles
+[Telegram @yhtyyar_kadyrov](https://t.me/yhtyyar_kadyrov) · [yhtyyar.kadyrov@yandex.ru](mailto:yhtyyar.kadyrov@yandex.ru) · open to remote QA roles
